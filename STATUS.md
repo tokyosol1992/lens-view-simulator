@@ -1,5 +1,10 @@
 # 렌즈 시뮬레이터 현재 상태
 
+## 2026-12-02 · 클라우드 대화용 프로젝트 스킬 추가
+
+- 작업 브랜치 `antigravity/add-cloud-skills-20261202`에 `.agents/skills/caveman-ko/SKILL.md`와 `.agents/skills/interview-me/SKILL.md`를 추가해 Antigravity 클라우드 대화에서 두 스킬을 자동 인식하도록 구성했다.
+- 정적 사이트·광학 계산·카탈로그·셰이더·GitHub Pages 배포는 변경하지 않았다. `main` 반영과 클라우드 세션 확인은 PR 병합 후 진행한다.
+
 ## 2026-11-09 · 사진 크기 및 노출 배치
 
 - 고정 화면에 맞추기 위해 넣었던 사진 높이 제한을 제거했다. 사진은 사용 가능한 너비를 채우고, 조리개·셔터와 ISO·노출 보정은 2열로 표시한다.
