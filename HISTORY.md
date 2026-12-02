@@ -1,3 +1,10 @@
+## 2026-12-02 (Asia/Seoul) · 클라우드 대화용 프로젝트 스킬 추가
+
+- 요청·결정: 로컬 전역 스킬(`caveman-ko`, `interview-me`)을 Antigravity 클라우드 대화에서도 사용할 수 있도록 4개 개발 원본 저장소에 `.agents/skills/` 2종을 추가한다.
+- 변경: 최신 `main`(`afe939d`)에서 `antigravity/add-cloud-skills-20261202` 브랜치를 생성해 `.agents/skills/caveman-ko/SKILL.md`, `.agents/skills/interview-me/SKILL.md`를 추가하고 `STATUS.md`·`HISTORY.md`를 갱신했다. 정적 사이트·광학·셰이더 코드는 변경하지 않았다.
+- 검증·한계: 두 스킬의 YAML frontmatter·UTF-8·`.gitignore` 및 개인 경로/민감 정보 미포함을 확인했다. 클라우드 세션에서의 실제 로딩 확인은 PR 병합 후 필요하다.
+- 다음 작업: 사용자 확인 후 PR을 `main`에 병합하고 새 클라우드 세션에서 두 스킬 인식을 확인한다.
+
 ## 2026-11-09 (Asia/Seoul) · 사진 크기 및 노출 배치
 
 - 요청: 작아진 사진을 복원하고 조리개·셔터와 ISO·노출 보정을 두 칸씩 배치.
